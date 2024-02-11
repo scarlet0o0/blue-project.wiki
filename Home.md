@@ -7,7 +7,7 @@
 <br/>
 <br/>
 <br/>
-[링크](https://excalidraw.com/#json=kTpPlEqWoSmdticibpLs3,lcukgccPgUQaAdrQVJTNBg)
+[링크](https://excalidraw.com/#json=cHqzWx5WCXijdfVv0lIg2,WLMJT6MpgxMdkbD82IfNSw)
 # 화면 기능 분석
 ## 로그인 화면 
 ![image](https://github.com/scarlet0o0/blue-project/assets/67679972/52071ded-779e-400e-9d57-6927237d8a57)
