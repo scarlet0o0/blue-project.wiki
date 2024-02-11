@@ -15,6 +15,9 @@
 <br/>
 
 ## 메인 화면 
+### 리뷰 저장
+![image](https://github.com/scarlet0o0/blue-project/assets/67679972/cb0dcaa4-7d51-4d33-8b9f-ca9e28157fc7)
+
 
 <br/>
 <br/>
